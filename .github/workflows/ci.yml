@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   build:
-    name: Lint and build
+    name: Typecheck and build
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -27,8 +27,8 @@ jobs:
 
       - run: pnpm install --frozen-lockfile
 
-      - name: Lint
-        run: pnpm lint
+      # Lint is not run yet: `pnpm lint` fails on main because ESLint 9 needs an eslint.config.js
+      # and the repo still has a legacy .eslintrc.cjs. Add a Lint step once that is migrated.
 
       - name: Typecheck and build
         run: pnpm build
