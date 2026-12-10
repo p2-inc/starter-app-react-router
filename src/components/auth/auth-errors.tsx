@@ -3,9 +3,7 @@ import { useOidc } from "@/oidc";
 import { AlertCircle } from "lucide-react";
 
 export function AuthErrors() {
-  const { initializationError } = useOidc({
-    assert: "user logged in",
-  });
+  const { initializationError } = useOidc();
 
   return (
     initializationError !== undefined && (
