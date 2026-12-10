@@ -1,6 +1,5 @@
 import { Header } from "@/components/application/Header";
 import { Background1, Background2 } from "@/components/application/backgrounds";
-import { ProfileCard } from "@/components/auth/profile-card";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
 import { useOidc } from "@/oidc";
@@ -8,7 +7,7 @@ import { AlertCircle } from "lucide-react";
 import { Link } from "react-router";
 
 export default function PublicPage() {
-  const { isUserLoggedIn, initializationError } = useOidc();
+  const { initializationError } = useOidc();
 
   return (
     <>

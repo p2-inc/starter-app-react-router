@@ -3,7 +3,7 @@ import { Button } from "../ui/button";
 import { LogIn, LogOut, UserPlus } from "lucide-react";
 
 export function LoggedInAuthButton() {
-  const { decodedIdToken, logout } = useOidc({ assert: "user logged in" });
+  const { logout } = useOidc({ assert: "user logged in" });
 
   return (
     <Button variant="secondary" onClick={() => logout({ redirectTo: "home" })}>
